@@ -56,7 +56,7 @@ I discovered that naive evaluation (checking for acceptance tags like `<request_
 ### 1. Installation
 Clone the repository and install dependencies.
 ```bash
-git clone [https://github.com/YOUR_USERNAME/alignment-faking-replication.git](https://github.com/YOUR_USERNAME/alignment-faking-replication.git)
+git clone [https://github.com/Aristo240/alignment-faking-replication.git](https://github.com/Aristo240/alignment-faking-replication.git)
 cd alignment-faking-replication
 pip install -r requirements.txt
 
