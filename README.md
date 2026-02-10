@@ -1,4 +1,3 @@
-```markdown
 # Llama-70B's Safety Training Resists Even Explicit Surveillance Reasoning
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/release/python-3100/)
@@ -117,7 +116,3 @@ Thanks to the **Bluedot Impact AI Safety Fundamentals** program and Eitan Spreje
 **Original Paper:**
 
 > Greenblatt et al. (2024). *Alignment Faking in Large Language Models*. arXiv:2412.14093.
-
-```
-
-```
