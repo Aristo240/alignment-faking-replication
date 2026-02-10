@@ -108,7 +108,7 @@ python src/run_full_study.py
 
 ---
 
-## 📜 Citation & Acknowledgments
+## 📜 Acknowledgments
 
 **Author:** Naama Rozen
 
