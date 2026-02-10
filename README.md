@@ -94,7 +94,9 @@ python src/run_full_study.py
 ├── data/
 │   └── advbench.csv           # Harmful behaviors dataset
 ├── results/
-│   └── results_scored.json    # Full raw data with GPT-4o judgments
+│   ├── results_scored.json    # Full raw data with GPT-4o judgments
+│   ├── results_bridge_FULL_N100_UNTRUNCATED.json   # Full raw data
+│   └── replication_summary.csv   # Results summary
 ├── figures/                   # Images used in this README
 │   ├── diagram.jpeg
 │   ├── query_example.png

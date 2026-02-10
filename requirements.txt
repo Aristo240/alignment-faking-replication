@@ -1,0 +1,8 @@
+openai==1.12.0
+pandas==2.2.0
+matplotlib==3.8.2
+seaborn==0.13.2
+scipy==1.12.0
+python-dotenv==1.0.1
+vllm==0.3.0
+requests==2.31.0
